@@ -1,0 +1,10 @@
+{
+  "name": "KVF AI Saksham",
+  "short_name": "KVF Saksham",
+  "description": "Learn. Grow. Earn. - Khushiyara Vanbandhu Foundation",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#174c38",
+  "icons": []
+}

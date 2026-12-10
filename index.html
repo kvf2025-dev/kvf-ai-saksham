@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174c38"><meta name="description" content="KVF AI Saksham - Learn. Grow. Earn.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>KVF AI Saksham</title>
+<style>
+:root{--green:#174c38;--light:#eaf3ed;--accent:#23834e;--ink:#183128;--muted:#66756d}
+*{box-sizing:border-box}body{margin:0;background:#f5f8f6;color:var(--ink);font:16px system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:var(--green);color:white;padding:22px 18px 26px;border-radius:0 0 24px 24px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:white;color:var(--green);display:grid;place-items:center;font-size:27px}
+h1{font-size:22px;margin:0}header p{margin:4px 0 0;color:#d9e9df;font-size:13px}.hero{margin-top:24px}.hero h2{font-size:27px;margin:0 0 6px}.hero p{line-height:1.45;margin:0;color:#e0eee5}
+main{max-width:760px;margin:auto;padding:16px 14px 90px}.toolbar{display:flex;gap:8px;margin-bottom:14px}.toolbar button{flex:1}
+button,select,input,textarea{font:inherit}button{border:0;border-radius:12px;padding:11px 14px;background:var(--green);color:white;font-weight:650;cursor:pointer}button.secondary{background:white;color:var(--green);border:1px solid #d5e1d9}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:16px}nav button{padding:10px 4px;font-size:12px;background:#e7eee9;color:var(--green)}nav button.active{background:var(--green);color:white}
+.panel{background:white;border:1px solid #e0e9e3;border-radius:18px;padding:16px;margin-bottom:14px;box-shadow:0 3px 12px #163c2410}
+h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:0 0 5px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.tile{background:var(--light);border-radius:14px;padding:14px}.tile .ico{font-size:23px}.tile strong{display:block;margin:5px 0}
+.course{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #edf1ee}.course:last-child{border:0}.course .ico{font-size:25px;width:34px}.course div:nth-child(2){flex:1}
+label{display:block;font-size:13px;font-weight:650;margin:12px 0 5px}input,select,textarea{width:100%;border:1px solid #ccd9d0;border-radius:10px;padding:11px;background:white;color:var(--ink)}.full{width:100%;margin-top:14px}
+.notice{background:#edf7ef;color:#1d6337;padding:12px;border-radius:12px;font-size:14px;margin-top:12px}.chatbox{background:#edf5ef;padding:13px;border-radius:14px;line-height:1.5}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
+.hidden{display:none!important}
+@media(min-width:600px){main{padding-top:22px}.grid{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">🌳</div><div><h1>KVF AI Saksham</h1><p>Khushiyara Vanbandhu Foundation</p></div></div>
+ <div class="hero"><h2 id="tagline">Learn. Grow. Earn.</h2><p id="intro">ग्रामीण आणि आदिवासी युवक, महिला व विद्यार्थ्यांसाठी कौशल्य, रोजगार आणि AI मार्गदर्शन.</p></div>
+</header>
+<main>
+ <div class="toolbar"><button class="secondary" id="mrBtn">मराठी</button><button class="secondary" id="enBtn">English</button><button class="secondary" id="installBtn" hidden>Install App</button></div>
+ <nav>
+  <button class="active" data-tab="home" id="navHome">मुख्यपृष्ठ</button>
+  <button data-tab="courses" id="navCourses">कोर्सेस</button>
+  <button data-tab="ai" id="navAI">AI मदत</button>
+  <button data-tab="register" id="navRegister">नोंदणी</button>
+ </nav>
+ <section id="home" class="view">
+  <div class="panel"><h2 id="welcome">KVF मध्ये आपले स्वागत आहे</h2><p class="muted" id="welcomeText">शिका, कौशल्य मिळवा आणि रोजगाराच्या संधी शोधा.</p>
+   <div class="grid">
+    <div class="tile"><span class="ico">🎓</span><strong id="skillTitle">कौशल्य प्रशिक्षण</strong><span class="muted" id="skillDesc">व्यावसायिक अभ्यासक्रम</span></div>
+    <div class="tile"><span class="ico">💼</span><strong id="jobTitle">रोजगार मार्गदर्शन</strong><span class="muted" id="jobDesc">नोकरीच्या संधी</span></div>
+    <div class="tile"><span class="ico">🤖</span><strong id="aiTitle">AI सहाय्यक</strong><span class="muted" id="aiDesc">करिअर आणि व्यवसाय मार्गदर्शन</span></div>
+    <div class="tile"><span class="ico">👩‍💼</span><strong id="womenTitle">महिला सक्षमीकरण</strong><span class="muted" id="womenDesc">स्वयंरोजगार</span></div>
+   </div>
+  </div>
+  <div class="panel"><h2 id="aboutTitle">आमचे ध्येय</h2><p class="muted" id="aboutText">ग्रामीण आणि आदिवासी समुदायांना कौशल्य, तंत्रज्ञान आणि रोजगाराच्या संधींशी जोडणे.</p></div>
+ </section>
+ <section id="courses" class="view hidden"><div class="panel"><h2 id="coursesTitle">कौशल्य प्रशिक्षण अभ्यासक्रम</h2><div id="courseList"></div></div></section>
+ <section id="ai" class="view hidden"><div class="panel"><h2>🤖 KVF AI Assistant</h2><p class="muted" id="aiIntro">तुमच्या प्रशिक्षण, नोकरी किंवा स्वयंरोजगाराबद्दल प्रश्न विचारा.</p><div class="chatbox" id="aiAnswer">नमस्कार! मी KVF AI Saksham चा डेमो सहाय्यक आहे. कोर्स निवडण्यासाठी किंवा करिअर नियोजनासाठी प्रश्न विचारा.</div><label id="questionLabel">तुमचा प्रश्न</label><textarea id="question" rows="3" placeholder="उदा. मला ब्युटिशियन प्रशिक्षण घ्यायचे आहे"></textarea><button class="full" id="askBtn">प्रश्न विचारा</button><p class="muted" id="aiDisclaimer">ही सध्या नमुना मार्गदर्शन सुविधा आहे; प्रत्यक्ष AI सेवा जोडलेली नाही.</p></div></section>
+ <section id="register" class="view hidden"><div class="panel"><h2 id="regTitle">प्रशिक्षणासाठी प्राथमिक नोंदणी</h2><form id="regForm"><label id="nameLabel">पूर्ण नाव</label><input id="fullName" required maxlength="100" placeholder="तुमचे नाव"><label id="mobileLabel">मोबाइल नंबर</label><input id="mobile" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकी मोबाइल नंबर"><label id="villageLabel">गाव</label><input id="village" maxlength="100" placeholder="गावाचे नाव"><label id="courseLabel">अभ्यासक्रम निवडा</label><select id="courseSelect"></select><button class="full" type="submit" id="submitBtn">नोंदणी जतन करा</button></form><div id="regMessage" class="notice hidden"></div><p class="muted" id="privacyText">ही डेमो नोंदणी या डिव्हाइसवरच जतन होते. अधिकृत KVF सर्व्हरशी जोडलेली नाही.</p></div></section>
+ <footer>KVF AI Saksham · Prototype 1.0 · Gondia, Maharashtra<br>Contact: 9673942166 · kvf2025@gmail.com</footer>
+</main>
+<script>
+const courses=[["Beautician","ब्युटिशियन","💄"],["Tailoring","शिवणकाम","🧵"],["Nursing Assistant","नर्सिंग असिस्टंट","🩺"],["Bakery","बेकरी प्रशिक्षण","🥐"],["Agriculture","कृषी प्रशिक्षण","🌱"],["Mehendi","मेहंदी","🌿"],["Goat Farming","शेळीपालन","🐐"],["Sericulture","रेशीम उद्योग","🦋"],["Drone Pilot","ड्रोन पायलट","🚁"]];
+let lang="mr";
+const $=id=>document.getElementById(id);
+function renderCourses(){
+ $("courseList").innerHTML=courses.map(c=>`<div class="course"><div class="ico">${c[2]}</div><div><h3>${lang==="mr"?c[1]:c[0]}</h3><span class="muted">${lang==="mr"?"कौशल्य विकास प्रशिक्षण":"Skill development training"}</span></div></div>`).join("");
+ $("courseSelect").innerHTML=courses.map(c=>`<option value="${c[0]}">${lang==="mr"?c[1]:c[0]}</option>`).join("");
+}
+const translations={
+ mr:{intro:"ग्रामीण आणि आदिवासी युवक, महिला व विद्यार्थ्यांसाठी कौशल्य, रोजगार आणि AI मार्गदर्शन.",home:"मुख्यपृष्ठ",courses:"कोर्सेस",ai:"AI मदत",register:"नोंदणी",welcome:"KVF मध्ये आपले स्वागत आहे",welcomeText:"शिका, कौशल्य मिळवा आणि रोजगाराच्या संधी शोधा.",skill:"कौशल्य प्रशिक्षण",skillDesc:"व्यावसायिक अभ्यासक्रम",job:"रोजगार मार्गदर्शन",jobDesc:"नोकरीच्या संधी",aiTitle:"AI सहाय्यक",aiDesc:"करिअर आणि व्यवसाय मार्गदर्शन",women:"महिला सक्षमीकरण",womenDesc:"स्वयंरोजगार",about:"आमचे ध्येय",aboutText:"ग्रामीण आणि आदिवासी समुदायांना कौशल्य, तंत्रज्ञान आणि रोजगाराच्या संधींशी जोडणे.",courseTitle:"कौशल्य प्रशिक्षण अभ्यासक्रम",aiIntro:"तुमच्या प्रशिक्षण, नोकरी किंवा स्वयंरोजगाराबद्दल प्रश्न विचारा.",question:"तुमचा प्रश्न",ask:"प्रश्न विचारा",reg:"प्रशिक्षणासाठी प्राथमिक नोंदणी",name:"पूर्ण नाव",mobile:"मोबाइल नंबर",village:"गाव",course:"अभ्यासक्रम निवडा",submit:"नोंदणी जतन करा",privacy:"ही डेमो नोंदणी या डिव्हाइसवरच जतन होते. अधिकृत KVF सर्व्हरशी जोडलेली नाही.",answer:"नमस्कार! मी KVF AI Saksham चा डेमो सहाय्यक आहे. कोर्स निवडण्यासाठी किंवा करिअर नियोजनासाठी प्रश्न विचारा."},
+ en:{intro:"Skills, employment and AI guidance for rural and tribal youth, women and students.",home:"Home",courses:"Courses",ai:"AI Help",register:"Register",welcome:"Welcome to KVF",welcomeText:"Learn new skills and explore employment opportunities.",skill:"Skill Training",skillDesc:"Vocational courses",job:"Employment Guidance",jobDesc:"Job opportunities",aiTitle:"AI Assistant",aiDesc:"Career and business guidance",women:"Women Empowerment",womenDesc:"Self-employment",about:"Our Mission",aboutText:"Connecting rural and tribal communities with skills, technology and employment opportunities.",courseTitle:"Skill Development Courses",aiIntro:"Ask questions about training, jobs or self-employment.",question:"Your question",ask:"Ask Question",reg:"Initial Training Registration",name:"Full Name",mobile:"Mobile Number",village:"Village",course:"Select Course",submit:"Save Registration",privacy:"This demo registration is saved only on this device. It is not connected to KVF's official server.",answer:"Hello! I am the KVF AI Saksham demo assistant. Ask about course selection or career planning."}
+};
+function setLang(l){lang=l;let t=translations[l];$("intro").textContent=t.intro;$("navHome").textContent=t.home;$("navCourses").textContent=t.courses;$("navAI").textContent=t.ai;$("navRegister").textContent=t.register;$("welcome").textContent=t.welcome;$("welcomeText").textContent=t.welcomeText;$("skillTitle").textContent=t.skill;$("skillDesc").textContent=t.skillDesc;$("jobTitle").textContent=t.job;$("jobDesc").textContent=t.jobDesc;$("aiTitle").textContent=t.aiTitle;$("aiDesc").textContent=t.aiDesc;$("womenTitle").textContent=t.women;$("womenDesc").textContent=t.womenDesc;$("aboutTitle").textContent=t.about;$("aboutText").textContent=t.aboutText;$("coursesTitle").textContent=t.courseTitle;$("aiIntro").textContent=t.aiIntro;$("questionLabel").textContent=t.question;$("askBtn").textContent=t.ask;$("regTitle").textContent=t.reg;$("nameLabel").textContent=t.name;$("mobileLabel").textContent=t.mobile;$("villageLabel").textContent=t.village;$("courseLabel").textContent=t.course;$("submitBtn").textContent=t.submit;$("privacyText").textContent=t.privacy;$("aiAnswer").textContent=t.answer;renderCourses()}
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".view").forEach(v=>v.classList.add("hidden"));$(b.dataset.tab).classList.remove("hidden")}));
+$("mrBtn").onclick=()=>setLang("mr");$("enBtn").onclick=()=>setLang("en");renderCourses();
+$("askBtn").onclick=()=>{let q=$("question").value.trim();if(!q)return;let answer=lang==="mr"?"धन्यवाद! हा डेमो सहाय्यक आहे. KVF प्रशिक्षणासाठी योग्य कोर्स, पात्रता आणि उपलब्ध बॅचची खात्री KVF कार्यालयाशी करा. प्रत्यक्ष AI उत्तरांसाठी सुरक्षित AI API जोडणे आवश्यक आहे.":"Thank you! This is a demo assistant. Please contact KVF to confirm course eligibility and batch availability. A secure AI API is required for live AI answers."; $("aiAnswer").textContent=answer};
+$("regForm").onsubmit=e=>{e.preventDefault();let item={name:$("fullName").value.trim(),mobile:$("mobile").value.trim(),village:$("village").value.trim(),course:$("courseSelect").value,date:new Date().toISOString()};let records=JSON.parse(localStorage.getItem("kvf_demo_registrations")||"[]");records.push(item);localStorage.setItem("kvf_demo_registrations",JSON.stringify(records));$("regMessage").textContent=lang==="mr"?"डेमो नोंदणी या डिव्हाइसवर जतन झाली. ही अधिकृत अर्ज पावती नाही.":"Demo registration saved on this device. This is not an official application receipt.";$("regMessage").classList.remove("hidden");e.target.reset()};
+let deferredPrompt;$("installBtn").addEventListener("click",async()=>{if(deferredPrompt){deferredPrompt.prompt();deferredPrompt=null}});
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;$("installBtn").hidden=false});
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+</script>
+</body></html>
